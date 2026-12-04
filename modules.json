@@ -74,7 +74,7 @@
       "category": "contact",
       "id": "t5ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Ofislerimiz",
           "en": "Our offices",
@@ -534,7 +534,7 @@
       "index": 11,
       "desing": {
         "img": "emlak-ilan-cephe.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Kuzey Yaka Gayrimenkul",
           "en": "Kuzey Yaka Real Estate",
@@ -734,7 +734,8 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "logoH": "44px"
+        "logoH": "44px",
+        "logoimg": ""
       },
       "data": [],
       "id": "aj7qfb",
@@ -2658,7 +2659,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Satmak ya da kiraya vermek istediğiniz mülk için değerleme görüşmesi talep edin; bu demo sitede gerçek rapor üretilmez.",
+          "en": "Request a valuation meeting for the property you want to sell or rent out; no real report is produced on this demo site.",
+          "ar": "اطلب اجتماع تقييم للعقار الذي ترغب في بيعه أو تأجيره؛ لا يُنتج تقرير حقيقي في هذا الموقع التجريبي."
+        },
         "btn1Url": "degerleme",
         "btn2Url": "danismanlarimiz",
         "number": "",
@@ -2765,7 +2770,7 @@
       "local": "body",
       "desing": {
         "img": "emlak-ilan-salon.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Deniz manzaralı 3+1 daire — Kadıköy",
@@ -4163,7 +4168,8 @@
           "tr": "Sonraki adım",
           "en": "Next step",
           "ar": "الخطوة التالية"
-        }
+        },
+        "stil": "yatay"
       },
       "data": [
         {
@@ -4274,7 +4280,8 @@
           "tr": "Sonraki adım",
           "en": "Next step",
           "ar": "الخطوة التالية"
-        }
+        },
+        "stil": "kartli"
       },
       "data": [
         {
